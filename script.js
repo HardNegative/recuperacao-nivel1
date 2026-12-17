@@ -12,7 +12,6 @@ botaoContato.addEventListener("click", function () {
   }
 });
 
-
 // Calculadora de média
 const botaoCalcular = document.querySelector("#botao-calcular");
 const resultadoMedia = document.querySelector("#resultado-media");
@@ -22,5 +21,9 @@ botaoCalcular.addEventListener("click", function () {
   const nota2 = Number(document.querySelector("#nota2").value);
   const media = (nota1 + nota2) / 2;
 
-  resultadoMedia.textContent = "Sua média é " + media;
+  if (media >= 6) {
+    resultadoMedia.textContent = "Sua média é " + media + " - Aprovado";
+  } else {
+    resultadoMedia.textContent = "Sua média é " + media + " - Reprovado";
+  }
 });
