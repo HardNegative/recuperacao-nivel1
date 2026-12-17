@@ -22,6 +22,11 @@ nav a {
   font-weight: bold;
 }
 
+a:hover {
+  color: #dc2626;
+  text-decoration: underline;
+}
+
 section {
   padding: 24px;
   max-width: 800px;
@@ -31,6 +36,8 @@ section {
 
 img {
   max-width: 100%;
+  border: 3px solid #1d4ed8;
+  border-radius: 16px;
 }
 
 button {
